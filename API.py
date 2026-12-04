@@ -29,6 +29,10 @@ def get_connection():
 def home():
     return FileResponse(Path(__file__).with_name("index.html"))
 
+@app.get("/logo.png")
+def get_logo():
+    return FileResponse(Path(__file__).with_name("logo.png"))
+
 
 @app.get("/transactions")
 def get_transactions(
